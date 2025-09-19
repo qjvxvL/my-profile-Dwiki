@@ -185,6 +185,7 @@ fun ProfileActions() {
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(8.dp)
         ) {
+            // settings
             Text("Settings")
         }
     }
